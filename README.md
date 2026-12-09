@@ -10,7 +10,7 @@ I'm finishing a B.Tech in Artificial Intelligence & Data Science at JECRC (gradu
 
 - **Business & systems analysis:** I map workflows across six departments (Amazon, Shopify, Meta, TikTok, Etsy and social media) and turn them into requirements for features.
 - **UAT & rollout:** I ran user acceptance testing on our in-house PPC module with the Senior PPC Manager and adjusted the UI until the team adopted it.
-- **Ad-spend optimization:** I designed a search-term and n-gram triage engine inside the company ERP. It sorts 19,000+ search terms across 600+ campaigns into clear next steps and helped recover $100–200 a day in wasted spend.
+- **Ad-spend optimization:** I designed a search-term and n-gram triage engine inside the company ERP. It sorts 19,000+ search terms across 600+ campaigns into clear next steps. I flagged terms wasting about $100–200 a day, and after review with the Senior PPC Manager we blocked them as negative keywords ([case study](https://github.com/vishesh-techy/amazon-ppc-ngram-triage)).
 - **Data & databases:** I moved a legacy Firebase backend to Supabase/PostgreSQL using versioned migrations, Row Level Security and real-time triggers.
 - **Troubleshooting:** I researched a data blackout covering half the catalog, traced it to a Google Sheets timeout and gave the database team a clear fix.
 
@@ -23,6 +23,8 @@ I'm open to **business analyst, systems analyst, UAT/QA and strategy** roles. I 
 Longer term, I'm working toward **machine learning engineering**. I understand how forecasting models work and use them in projects, and I'm now learning to build them from scratch.
 
 ## Projects
+
+**[Amazon PPC n-gram triage](https://github.com/vishesh-techy/amazon-ppc-ngram-triage):** a case study of the search-term triage I designed at Ridhi Block Print, with real (redacted) screenshots and a working demo on fake data. It splits search terms into word patterns and uses a probability test to tell wasted spend from bad luck. Python · pandas · Streamlit.
 
 **[EconForecaster Pro](https://github.com/vishesh-techy/economic-forecasting-ml):** a Streamlit app from my machine learning internship at MNIT Jaipur. It turns 25 years of Federal Reserve data into economic forecasts and "what-if" shock tests. I built the data pipeline and dashboard and presented weekly demos; the model code was developed under a senior mentor's guidance.
 

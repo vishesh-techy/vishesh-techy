@@ -18,13 +18,15 @@ Right now I'm an IT trainee at Ridhi Block Print in Jaipur, working on ad-spend 
 - **Business & systems analysis:** I map workflows across six departments (Amazon, Shopify, Meta, TikTok, Etsy and social media) and turn them into feature requirements.
 - **User testing & rollout:** I ran user acceptance testing on our in-house PPC module with the Senior PPC Manager and kept adjusting the UI until the team adopted it.
 - **Data & databases:** I moved a legacy Firebase backend to Supabase/PostgreSQL using versioned migrations, Row Level Security and real-time triggers.
-- **Troubleshooting:** When data for half the catalog went dark, I traced it to a Google Sheets timeout and gave the database team a clear fix.
+- **Troubleshooting:** One of our two brands had quietly gone missing from the ad dashboards. I had no backend access, so I proved it from the browser, gave the backend team a probe and a fix plan, and kept following up until it was fixed ([case study](https://github.com/vishesh-techy/brand-data-blackout-case-study)).
 
 Most of this work lives in private company repositories.
 
 ## Projects
 
 **[Amazon PPC n-gram triage](https://github.com/vishesh-techy/amazon-ppc-ngram-triage):** a case study of the search-term triage I designed at Ridhi Block Print, with real (redacted) screenshots and a working demo on fake data. It splits search terms into word patterns and uses a probability test to tell wasted spend from bad luck. Python · pandas · Streamlit.
+
+**[The brand that wasn't there](https://github.com/vishesh-techy/brand-data-blackout-case-study):** a case study of a silent data failure I caught at Ridhi Block Print. One brand had dropped out of four nightly ad-data caches and nothing had flagged it. It has the real (redacted) evidence, plus a small Python simulation of the failure and of the fix I asked for.
 
 **[EconForecaster Pro](https://github.com/vishesh-techy/economic-forecasting-ml):** a Streamlit app from my machine learning internship at MNIT Jaipur. It turns 25 years of Federal Reserve data into economic forecasts and "what-if" shock tests. I built the data pipeline and dashboard and presented weekly demos; the model code was developed under a senior mentor's guidance.
 

@@ -1,26 +1,26 @@
 # Hi, I'm Vishesh 👋
 
-**Business Systems Analyst · AI & Automation.** I'm an IT trainee at Ridhi Block Print in Jaipur, where I turn messy business workflows into tools that teams actually use: ad-spend analytics, database migrations and internal automation, built with AI-assisted development.
+I'm a data and business systems analyst who likes getting to the bottom of things. Hand me a problem I've never seen and I'll read, test and ask questions until it makes sense, then build something a team can actually use.
 
-My biggest strengths are **research and adaptability**. I dig into unfamiliar problems until I understand them, and I pick up new tools and domains fast. In my current role alone I've moved between ad-spend analytics, database migration, pipeline debugging and user testing.
+Right now I'm an IT trainee at Ridhi Block Print in Jaipur, working on ad-spend analytics, database migrations and internal automation. I'm also finishing a B.Tech in Artificial Intelligence & Data Science at JECRC (graduating 2027).
 
-I'm finishing a B.Tech in Artificial Intelligence & Data Science at JECRC (graduating 2027).
+**Open to:** data analyst, data science, business analyst and systems analyst roles.
 
-## What I do
+## How I work
 
-- **Business & systems analysis:** I map workflows across six departments (Amazon, Shopify, Meta, TikTok, Etsy and social media) and turn them into requirements for features.
-- **UAT & rollout:** I ran user acceptance testing on our in-house PPC module with the Senior PPC Manager and adjusted the UI until the team adopted it.
-- **Ad-spend optimization:** I designed a search-term and n-gram triage engine inside the company ERP. It sorts 19,000+ search terms across 600+ campaigns into clear next steps. I flagged terms wasting about $100–200 a day, and after review with the Senior PPC Manager we blocked them as negative keywords ([case study](https://github.com/vishesh-techy/amazon-ppc-ngram-triage)).
+- **Research first.** Before I designed our ad-spend tool, I spent over a month running live Amazon campaigns myself, so the rules I wrote matched how the PPC team really makes decisions.
+- **Quick to adapt.** In one role I've moved between ad analytics, a database migration, pipeline debugging and user testing, and learned each one as I went.
+- **Numbers before opinions.** "0 orders in 85 clicks has a 0.2% chance of being bad luck" convinces a team faster than "this keyword looks bad."
+
+## What I've done at Ridhi Block Print
+
+- **Ad-spend analysis:** I designed a search-term and n-gram triage engine inside the company ERP. It sorts 19,000+ search terms across 600+ campaigns into clear next steps. I flagged terms wasting about $100–200 a day, and after a review with the Senior PPC Manager we blocked them as negative keywords ([case study](https://github.com/vishesh-techy/amazon-ppc-ngram-triage)).
+- **Business & systems analysis:** I map workflows across six departments (Amazon, Shopify, Meta, TikTok, Etsy and social media) and turn them into feature requirements.
+- **User testing & rollout:** I ran user acceptance testing on our in-house PPC module with the Senior PPC Manager and kept adjusting the UI until the team adopted it.
 - **Data & databases:** I moved a legacy Firebase backend to Supabase/PostgreSQL using versioned migrations, Row Level Security and real-time triggers.
-- **Troubleshooting:** I researched a data blackout covering half the catalog, traced it to a Google Sheets timeout and gave the database team a clear fix.
+- **Troubleshooting:** When data for half the catalog went dark, I traced it to a Google Sheets timeout and gave the database team a clear fix.
 
 Most of this work lives in private company repositories.
-
-## What I'm looking for
-
-I'm open to **business analyst, systems analyst, UAT/QA and strategy** roles. I like work that sits between the business and the tech.
-
-Longer term, I'm working toward **machine learning engineering**. I understand how forecasting models work and use them in projects, and I'm now learning to build them from scratch.
 
 ## Projects
 
@@ -28,9 +28,15 @@ Longer term, I'm working toward **machine learning engineering**. I understand h
 
 **[EconForecaster Pro](https://github.com/vishesh-techy/economic-forecasting-ml):** a Streamlit app from my machine learning internship at MNIT Jaipur. It turns 25 years of Federal Reserve data into economic forecasts and "what-if" shock tests. I built the data pipeline and dashboard and presented weekly demos; the model code was developed under a senior mentor's guidance.
 
+## Where I'm headed
+
+I like work that sits between the business and the data. Longer term, I'm working toward **machine learning engineering**. I understand how forecasting models work and use them in projects, and I'm now learning to build them from scratch.
+
 ## Toolkit
 
-SQL · PostgreSQL (PL/pgSQL) · Supabase · Firebase/Firestore · Google Apps Script · REST APIs · Amazon SP-API · Python · Streamlit · Git/GitHub (branching, PRs) · AI-assisted development
+- **Data & analysis:** SQL · PostgreSQL (PL/pgSQL) · Python · pandas · Streamlit
+- **Backend & automation:** Supabase · Firebase/Firestore · Google Apps Script · REST APIs · Amazon SP-API
+- **Workflow:** Git/GitHub (branching, PRs) · AI-assisted development
 
 ## Beyond work
 

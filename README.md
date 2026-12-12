@@ -39,7 +39,7 @@ I like work that sits between the business and the data. Longer term, I'm workin
 ## Toolkit
 
 - **Data & analysis:** SQL · PostgreSQL (PL/pgSQL) · Python · pandas · Streamlit
-- **Backend & automation:** Supabase · Firebase/Firestore · Google Apps Script · REST APIs · Amazon SP-API
+- **Backend & automation:** Supabase · Firebase/Firestore · Google Apps Script · REST APIs · Amazon Ads API · Amazon SP-API · Anthropic (Claude) API
 - **Workflow:** Git/GitHub (branching, PRs) · AI-assisted development
 
 ## Beyond work

@@ -26,6 +26,8 @@ Most of this work lives in private company repositories.
 
 **[Amazon PPC n-gram triage](https://github.com/vishesh-techy/amazon-ppc-ngram-triage):** a case study of the search-term triage I designed at work, with redacted screenshots and a working demo on fake data. It splits search terms into word patterns and uses a probability test to tell wasted spend from bad luck. Python · pandas · Streamlit.
 
+**[Amazon PPC account dashboard](https://github.com/vishesh-techy/amazon-ppc-dashboard):** an account-level dashboard on synthetic data, built from the PPC research I did before writing our build roadmap. It puts each ad type (SP, SB, SD) next to account numbers like TACoS, organic share and budget pacing, and adds plain-language flags such as "SB ACoS rose, but account TACoS held steady." Python · pandas · Streamlit.
+
 **[The brand that wasn't there](https://github.com/vishesh-techy/brand-data-blackout-case-study):** a case study of a silent data failure I caught at work. One brand had dropped out of four nightly ad-data caches and nothing had flagged it. It has the redacted evidence, plus a small Python simulation of the failure and of the fix I asked for.
 
 **[EconForecaster Pro](https://github.com/vishesh-techy/economic-forecasting-ml):** a Streamlit app from my machine learning internship at MNIT Jaipur. It turns 25 years of Federal Reserve data into economic forecasts and "what-if" shock tests. I built the data pipeline and dashboard and presented weekly demos; the model code was developed under a senior mentor's guidance.

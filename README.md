@@ -30,6 +30,8 @@ Most of this work lives in private company repositories.
 
 **[The brand that wasn't there](https://github.com/vishesh-techy/brand-data-blackout-case-study):** a case study of a silent data failure I caught at work. One brand had dropped out of four nightly ad-data caches and nothing had flagged it. It has the redacted evidence, plus a small Python simulation of the failure and of the fix I asked for.
 
+**[Stockroom: Amazon inventory sync](https://github.com/vishesh-techy/amazon-inventory-sync):** a small inventory system I made as part of my e-commerce research, to work out how a stock sync with Amazon's SP-API works. It runs against a mock API with simulated data, and handles rate limits, repeat orders and failed syncs without messing up the stock. Built with Claude. [Live demo](https://vishesh-techy.github.io/amazon-inventory-sync/). JavaScript.
+
 **[EconForecaster Pro](https://github.com/vishesh-techy/economic-forecasting-ml):** a Streamlit app from my machine learning internship at MNIT Jaipur. It turns 25 years of Federal Reserve data into economic forecasts and "what-if" shock tests. I built the data pipeline and dashboard and presented weekly demos; the model code was developed under a senior mentor's guidance.
 
 ## Where I'm headed

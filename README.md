@@ -22,6 +22,13 @@ Right now I'm an IT trainee at a home-textile e-commerce company, working on ad-
 
 Most of this work is in private company repos, so I can't link it here.
 
+## What I'm learning right now
+
+Code review. At work I now get pull requests assigned to me and review requests from the team, so I'm learning how to review someone else's code properly.
+
+<img width="900" alt="Pull requests assigned to me and waiting for my review" src="https://github.com/user-attachments/assets/758e60c6-9076-4d36-8672-1e2e86e96b44" />
+<sub>My GitHub inbox at work. Repo names and some titles are blurred.</sub>
+
 ## Projects
 
 **[Amazon PPC n-gram triage](https://github.com/vishesh-techy/amazon-ppc-ngram-triage):** a case study of the search-term triage I designed at work, with redacted screenshots and a working demo on fake data. It splits search terms into word patterns and uses a probability test to tell wasted spend from bad luck. Python · pandas · Streamlit.

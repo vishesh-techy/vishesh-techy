@@ -1,6 +1,6 @@
 # Hi, I'm Vishesh 👋
 
-I'm a data and business systems analyst who likes getting to the bottom of things. Hand me a problem I've never seen and I'll read, test and ask questions until it makes sense, then build something a team can actually use.
+I'm a data and business systems analyst who likes getting to the bottom of things. Give me a problem I haven't seen before and I'll read, test and ask questions till it makes sense, then build something a team can actually use.
 
 Right now I'm an IT trainee at a home-textile e-commerce company, working on ad-spend analytics, database migrations and internal automation. I'm also finishing a B.Tech in Artificial Intelligence & Data Science at JECRC (graduating 2027).
 
@@ -9,7 +9,7 @@ Right now I'm an IT trainee at a home-textile e-commerce company, working on ad-
 ## How I work
 
 - **Research first.** Before I designed our ad-spend tool, I spent over a month running live Amazon campaigns myself, so the rules I wrote matched how the PPC team really makes decisions.
-- **Quick to adapt.** In one role I've moved between ad analytics, a database migration, pipeline debugging and user testing, and learned each one as I went.
+- **Quick to adapt.** In one role I've moved between ad analytics, a database migration, pipeline debugging and user testing, and learnt each one as I went.
 - **Numbers before opinions.** "0 orders in 85 clicks has a 0.2% chance of being bad luck" convinces a team faster than "this keyword looks bad."
 
 ## What I've done in my current role
@@ -20,7 +20,7 @@ Right now I'm an IT trainee at a home-textile e-commerce company, working on ad-
 - **Data & databases:** I moved a legacy Firebase backend to Supabase/PostgreSQL using versioned migrations, Row Level Security and real-time triggers.
 - **Troubleshooting:** One of our two brands had quietly gone missing from the ad dashboards. I had no backend access, so I proved it from the browser, gave the backend team a probe and a fix plan, and kept following up until it was fixed ([case study](https://github.com/vishesh-techy/brand-data-blackout-case-study)).
 
-Most of this work lives in private company repositories.
+Most of this work is in private company repos, so I can't link it here.
 
 ## Projects
 
@@ -30,13 +30,13 @@ Most of this work lives in private company repositories.
 
 **[The brand that wasn't there](https://github.com/vishesh-techy/brand-data-blackout-case-study):** a case study of a silent data failure I caught at work. One brand had dropped out of four nightly ad-data caches and nothing had flagged it. It has the redacted evidence, plus a small Python simulation of the failure and of the fix I asked for.
 
-**[Stockroom: Amazon inventory sync](https://github.com/vishesh-techy/amazon-inventory-sync):** a small inventory system I made as part of my e-commerce research, to work out how a stock sync with Amazon's SP-API works. It runs against a mock API with simulated data, and handles rate limits, repeat orders and failed syncs without messing up the stock. Built with Claude. [Live demo](https://vishesh-techy.github.io/amazon-inventory-sync/). JavaScript.
+**[Stockroom: Amazon inventory sync](https://github.com/vishesh-techy/amazon-inventory-sync):** a small inventory system I made as part of my e-commerce research, to work out how a stock sync with Amazon's SP-API works. It runs against a mock API with simulated data, and handles rate limits, repeat orders and failed syncs without messing up the stock. Built with some AI assistance. [Live demo](https://vishesh-techy.github.io/amazon-inventory-sync/). JavaScript.
 
-**[EconForecaster Pro](https://github.com/vishesh-techy/economic-forecasting-ml):** a Streamlit app from my machine learning internship at MNIT Jaipur. It turns 25 years of Federal Reserve data into economic forecasts and "what-if" shock tests. I built the data pipeline and dashboard and presented weekly demos; the model code was developed under a senior mentor's guidance.
+**[EconForecaster Pro](https://github.com/vishesh-techy/economic-forecasting-ml):** a Streamlit app from my machine learning internship at MNIT Jaipur. It turns 25 years of Federal Reserve data into economic forecasts and "what-if" shock tests. I built the data pipeline and dashboard and gave weekly demos, the model code was developed under a senior mentor's guidance.
 
 ## Where I'm headed
 
-I like work that sits between the business and the data. Longer term, I'm working toward **machine learning engineering**. I understand how forecasting models work and use them in projects, and I'm now learning to build them from scratch.
+I like work that sits between the business and the data. Longer term, I'm working toward **machine learning engineering**. I understand how forecasting models work and use them in projects. Now I'm learning to build them from scratch.
 
 ## Toolkit
 
